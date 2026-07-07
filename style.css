@@ -1,0 +1,53 @@
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:"Poppins";
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid grey;
+    padding: 10px 20px;
+    width: 400px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+h1{
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.input-box{
+    width: 100%;
+}
+
+.input-box input{
+    width: 100%;
+    padding: 15px 10px;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+button{
+    margin-top: 15px;
+    width: 100px;
+    padding: 10px 0;
+    margin-bottom: 10px;
+}
+ul li{
+    list-style-type: disc;
+    margin-bottom: 5px;
+}
